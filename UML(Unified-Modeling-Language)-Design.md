@@ -18,41 +18,58 @@ Here is the UML Design for our 'Cardio'
 **Time:** _Represents the timestamp for when the health record was recorded._
 
 ### Methods:
-**UserClass():** Default constructor for the UserClass.
-**UserClass(phone, systolic, diastolic, heart_Rate, comment, time):** Parameterized constructor to initialize the UserClass variables.
-**getPhone():** Returns the phone number associated with the health record.
-**getSystolic():** Returns the systolic blood pressure reading.
-**getDiastolic():** Returns the diastolic blood pressure reading.
-**getHeart_Rate():** Returns the heart rate reading.
-**getComment():** Returns the additional comment or note.
-**getTime():** Returns the timestamp for the health record.
-**compareTo(userClass):** Compares the timestamp of two UserClass objects.
+**UserClass():** _Default constructor for the UserClass._
+
+**UserClass(phone, systolic, diastolic, heart_Rate, comment, time):** _Parameterized constructor to initialize the UserClass variables._
+
+**getPhone():** _Returns the phone number associated with the health record._
+
+**getSystolic():** _Returns the systolic blood pressure reading._
+
+**getDiastolic():** _Returns the diastolic blood pressure reading._
+
+**getHeart_Rate():** _Returns the heart rate reading._
+
+**getComment():** _Returns the additional comment or note._
+
+**getTime():** _Returns the timestamp for the health record._
+
+**compareTo(userClass):** _Compares the timestamp of two UserClass objects._
 
 
 
 ## AdapterClass:
 
 ### Variables:
-context: Represents the context of the application/activity using the AdapterClass.
-arrayList: Represents the ArrayList of UserClass objects to be displayed in the RecyclerView.
-databaseReference: Represents the DatabaseReference for Firebase Database.
+**context:** _Represents the context of the application/activity using the AdapterClass._
+
+**arrayList:** _Represents the ArrayList of UserClass objects to be displayed in the RecyclerView._
+
+**databaseReference:** _Represents the DatabaseReference for Firebase Database._
 
 ### Methods:
-AdapterClass(context, list): Constructor to initialize the AdapterClass with the given context and ArrayList of UserClass objects.
-onCreateViewHolder(parent, viewType): Creates and returns a ViewHolder for the RecyclerView.
-onBindViewHolder(holder, position): Binds the data from UserClass objects to the views in the RecyclerView's ViewHolder.
-getItemCount(): Returns the total number of UserClass objects in the ArrayList.
-MyViewHolder(itemView): Constructor for the ViewHolder class that initializes the views within it.
+**AdapterClass(context, list):** _Constructor to initialize the AdapterClass with the given context and ArrayList of UserClass objects._
+
+**onCreateViewHolder(parent, viewType):** _Creates and returns a ViewHolder for the RecyclerView._
+
+**onBindViewHolder(holder, position):** _Binds the data from UserClass objects to the views in the RecyclerView's ViewHolder._
+
+**getItemCount():** _Returns the total number of UserClass objects in the ArrayList._
+
+**MyViewHolder(itemView):** _Constructor for the ViewHolder class that initializes the views within it._
 
 
 
 ## RecordList:
 
 ### Variables:
-arrayList: Represents the ArrayList of UserClass objects to store the health records.
+**arrayList:** _Represents the ArrayList of UserClass objects to store the health records._
 
 ### Methods:
-getRecords(): Returns the ArrayList of UserClass objects representing the health records.
-add(userClass): Adds a UserClass object to the arrayList of health records.
-delete(userClass): Deletes a UserClass object from the arrayList of health records.
-update(position, userClass): Updates the UserClass object at the specified position in the arrayList.
+**getRecords():** _Returns the ArrayList of UserClass objects representing the health records._
+
+**add(userClass):** _Adds a UserClass object to the arrayList of health records._
+
+**delete(userClass):** _Deletes a UserClass object from the arrayList of health records._
+
+**update(position, userClass):** _Updates the UserClass object at the specified position in the arrayList._
