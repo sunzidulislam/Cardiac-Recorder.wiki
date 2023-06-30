@@ -8,7 +8,7 @@ The app starts with a splash screen that displays a logo for a few seconds.
 
 ## 2. Start Screen
 
-https://github.com/sunzidulislam/Cardiac-Recorder/blob/ad2a023ff68a127c32b0cd85210d8dce5f6a11f7/startscreen.png
+![uml](https://github.com/sunzidulislam/Cardiac-Recorder/blob/ad2a023ff68a127c32b0cd85210d8dce5f6a11f7/startscreen.png)
 
 It provides options for users to either register or login to access their account.
 
@@ -16,7 +16,7 @@ It provides options for users to either register or login to access their accoun
 
 ## 3. Registration
 
-https://github.com/sunzidulislam/Cardiac-Recorder/blob/ad2a023ff68a127c32b0cd85210d8dce5f6a11f7/registerpage.png
+![uml](https://github.com/sunzidulislam/Cardiac-Recorder/blob/ad2a023ff68a127c32b0cd85210d8dce5f6a11f7/registerpage.png)
 
 If the user chooses the registration option, they are taken to the registration screen.
 The registration screen prompts the user to enter their details to create a new account.
@@ -26,7 +26,7 @@ Once the user fills in the required information and submits the registration for
 
 ## 4. Login
 
-https://github.com/sunzidulislam/Cardiac-Recorder/blob/ad2a023ff68a127c32b0cd85210d8dce5f6a11f7/loginpage.png
+![uml](https://github.com/sunzidulislam/Cardiac-Recorder/blob/ad2a023ff68a127c32b0cd85210d8dce5f6a11f7/loginpage.png)
 
 If the user selects the login option, they are directed to the login screen.
 The login screen consists of input fields for the user to enter their login credentials.
@@ -36,7 +36,7 @@ Upon entering valid credentials, the app verifies the information and grants acc
 
 ## 5. Home Page
 
-https://github.com/sunzidulislam/Cardiac-Recorder/blob/ad2a023ff68a127c32b0cd85210d8dce5f6a11f7/homepage.png
+![uml](https://github.com/sunzidulislam/Cardiac-Recorder/blob/ad2a023ff68a127c32b0cd85210d8dce5f6a11f7/homepage.png)
 
 The home page serves as the main interface of the app, displaying relevant information for the user.
 
@@ -44,7 +44,7 @@ The home page serves as the main interface of the app, displaying relevant infor
 
 ## 6. Add Record
 
-https://github.com/sunzidulislam/Cardiac-Recorder/blob/ad2a023ff68a127c32b0cd85210d8dce5f6a11f7/addrecord.png
+![uml](https://github.com/sunzidulislam/Cardiac-Recorder/blob/ad2a023ff68a127c32b0cd85210d8dce5f6a11f7/addrecord.png)
 
 From the home page, the user can navigate to the "Add Record" screen.
 The "Add Record" screen allows the user to enter the necessary details, such as systolic, diastolic, heart rate, and any additional comments, for a new health record.
@@ -54,7 +54,7 @@ Upon submitting the form, the app validates the data and adds the record to the 
 
 ## 7. Home Page
 
-https://github.com/sunzidulislam/Cardiac-Recorder/blob/ad2a023ff68a127c32b0cd85210d8dce5f6a11f7/homepage.png
+![uml](https://github.com/sunzidulislam/Cardiac-Recorder/blob/ad2a023ff68a127c32b0cd85210d8dce5f6a11f7/homepage.png)
 
 The home page also provides options for the user to update or delete existing health records.
 
@@ -62,6 +62,6 @@ The home page also provides options for the user to update or delete existing he
 
 ## 8. Update/ Delete Page
 
-https://github.com/sunzidulislam/Cardiac-Recorder/blob/ad2a023ff68a127c32b0cd85210d8dce5f6a11f7/updatedelete.png
+![uml](https://github.com/sunzidulislam/Cardiac-Recorder/blob/ad2a023ff68a127c32b0cd85210d8dce5f6a11f7/updatedelete.png)
 
 On this page, the user can modify the record's details or choose to delete it from their collection.
