@@ -10,6 +10,9 @@
 
 * Creating an Informative GitHub Readme
 
+* Generating and Hosting Javadoc Documentation
+
+
 
 ## Israt Tasnim Esha(1907090)
 
@@ -22,3 +25,5 @@
 * UML Designing
 
 * Developing a Comprehensive GitHub Wiki
+
+* Java Class Documentation
