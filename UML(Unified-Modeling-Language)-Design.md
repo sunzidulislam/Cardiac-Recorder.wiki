@@ -5,23 +5,23 @@ Here is the UML Design for our 'Cardio'
 ## UserClass:
 
 ### Variables:
-Phone: Represents the phone number associated with the health record.
-Systolic: Represents the systolic blood pressure reading.
-Diastolic: Represents the diastolic blood pressure reading.
-Heart_Rate: Represents the heart rate reading.
-Comment: Represents any additional comment or note related to the health record.
-Time: Represents the timestamp for when the health record was recorded.
+**Phone:** _Represents the phone number associated with the health record._
+**Systolic:** _Represents the systolic blood pressure reading._
+**Diastolic:** _Represents the diastolic blood pressure reading._
+**Heart_Rate:** _Represents the heart rate reading._
+**Comment:** _Represents any additional comment or note related to the health record._
+**Time:** _Represents the timestamp for when the health record was recorded._
 
 ### Methods:
-UserClass(): Default constructor for the UserClass.
-UserClass(phone, systolic, diastolic, heart_Rate, comment, time): Parameterized constructor to initialize the UserClass variables.
-getPhone(): Returns the phone number associated with the health record.
-getSystolic(): Returns the systolic blood pressure reading.
-getDiastolic(): Returns the diastolic blood pressure reading.
-getHeart_Rate(): Returns the heart rate reading.
-getComment(): Returns the additional comment or note.
-getTime(): Returns the timestamp for the health record.
-compareTo(userClass): Compares the timestamp of two UserClass objects.
+**UserClass():** Default constructor for the UserClass.
+**UserClass(phone, systolic, diastolic, heart_Rate, comment, time):** Parameterized constructor to initialize the UserClass variables.
+**getPhone():** Returns the phone number associated with the health record.
+**getSystolic():** Returns the systolic blood pressure reading.
+**getDiastolic():** Returns the diastolic blood pressure reading.
+**getHeart_Rate():** Returns the heart rate reading.
+**getComment():** Returns the additional comment or note.
+**getTime():** Returns the timestamp for the health record.
+**compareTo(userClass):** Compares the timestamp of two UserClass objects.
 
 
 
