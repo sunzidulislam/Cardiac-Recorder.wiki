@@ -6,10 +6,15 @@ Here is the UML Design for our 'Cardio'
 
 ### Variables:
 **Phone:** _Represents the phone number associated with the health record._
+
 **Systolic:** _Represents the systolic blood pressure reading._
+
 **Diastolic:** _Represents the diastolic blood pressure reading._
+
 **Heart_Rate:** _Represents the heart rate reading._
+
 **Comment:** _Represents any additional comment or note related to the health record._
+
 **Time:** _Represents the timestamp for when the health record was recorded._
 
 ### Methods:
