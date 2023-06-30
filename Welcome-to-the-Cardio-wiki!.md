@@ -1,5 +1,3 @@
-# **Welcome to the Cardio wiki!**
-
 Introducing Sunzidul Islam(1907079) and Israt Tasnim Esha(1907090) - the developers behind the Android app "Cardio". Our app is a cardiac recorder that helps users keep track of their blood pressure and heart rate.
 
 We know it's important to keep track of your health, so we made Cardio. It's an easy-to-use app that helps you monitor your heart health.
