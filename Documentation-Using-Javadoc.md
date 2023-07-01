@@ -8,4 +8,4 @@ https://sunzidulislam.github.io/Cardiac-Recorder/com/example/gitproject/RecordLi
 
 **Next Page:** [**_Workflow_**](https://github.com/sunzidulislam/Cardiac-Recorder/wiki/Workflow)
 
-**Previous Page:** [**_Documentation Using Javadoc_**](https://github.com/sunzidulislam/Cardiac-Recorder/wiki/Documentation-Using-Javadoc)
+**Previous Page:** [**_Mockup Design_**](https://github.com/sunzidulislam/Cardiac-Recorder/wiki/Mockup-Design)
