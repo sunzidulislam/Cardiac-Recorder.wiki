@@ -80,6 +80,6 @@ And here is the Screenshot
 
 
 
-[**Next Page: _Mockup Design_**](https://github.com/sunzidulislam/Cardiac-Recorder/wiki/Mockup-Design)
+**Next Page:** [**_Mockup Design_**](https://github.com/sunzidulislam/Cardiac-Recorder/wiki/Mockup-Design)
 
-[**Previous Page: _Home_**](https://github.com/sunzidulislam/Cardiac-Recorder/wiki)
+**Previous Page:** [**_Home_**](https://github.com/sunzidulislam/Cardiac-Recorder/wiki)
