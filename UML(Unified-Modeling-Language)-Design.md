@@ -73,3 +73,7 @@ Here is the UML Design for our _**Cardio**_
 **delete(userClass):** _Deletes a UserClass object from the arrayList of health records._
 
 **update(position, userClass):** _Updates the UserClass object at the specified position in the arrayList._
+
+
+
+**Mock Design:** https://github.com/sunzidulislam/Cardiac-Recorder/wiki/Mockup-Design
