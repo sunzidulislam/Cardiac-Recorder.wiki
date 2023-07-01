@@ -14,7 +14,7 @@ Likewise, clicking on the **Register Button** will lead to the **Register Page**
 ## Register Page
 ![HJ](https://github.com/sunzidulislam/Cardiac-Recorder/assets/60359567/192748aa-1e78-4fa5-a42a-29db3b952e76)
 
-After registering, we will be directed to the Home Page.
+After registering, we will be directed to the **Home Page**.
 
 ## Home Page
 ![HOME](https://github.com/sunzidulislam/Cardiac-Recorder/assets/60359567/c836677c-bccb-4380-aa31-4989647d68db)
@@ -29,3 +29,6 @@ On the **Home Page**, if we choose a record and press and hold it, we will be ta
 ## Update and Delete
 ![sdds](https://github.com/sunzidulislam/Cardiac-Recorder/assets/60359567/641eeb61-6207-44ef-953b-ddfd9bd97dc2)
 
+**Next Page:** [**_Documentation And User Guide Using README File_**](https://github.com/sunzidulislam/Cardiac-Recorder/wiki/Documentation-And-User-Guide-Using-README-File)
+
+**Previous Page:** [**_Documentation Using Javadoc_**](https://github.com/sunzidulislam/Cardiac-Recorder/wiki/Documentation-Using-Javadoc)
