@@ -76,4 +76,5 @@ Here is the UML Design for our _**Cardio**_
 
 
 
-**Mock Design:** https://github.com/sunzidulislam/Cardiac-Recorder/wiki/Mockup-Design
+## Mock Design:
+https://github.com/sunzidulislam/Cardiac-Recorder/wiki/Mockup-Design
