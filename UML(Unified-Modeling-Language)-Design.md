@@ -1,6 +1,6 @@
 Here is the UML Design in .drawio file for our _**Cardio**_
 
-[UML Design in .drawio file](https://github.com/sunzidulislam/Cardiac-Recorder/blob/main/uml.drawio)
+[uml.drawio](https://github.com/sunzidulislam/Cardiac-Recorder/blob/main/uml.drawio)
 
 And here is the Screenshot
 
