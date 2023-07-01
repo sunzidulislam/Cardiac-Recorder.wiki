@@ -13,7 +13,7 @@ Here is the UML Design for our _**Cardio**_
 
 **Heart_Rate:** _Represents the heart rate reading._
 
-**Comment:** _Represents any additional comment or note related to the health record._
+**Comment:** _Represents any additional comment related to the health record._
 
 **Time:** _Represents the timestamp for when the health record was recorded._
 
@@ -30,7 +30,7 @@ Here is the UML Design for our _**Cardio**_
 
 **getHeart_Rate():** _Returns the heart rate reading._
 
-**getComment():** _Returns the additional comment or note._
+**getComment():** _Returns the additional comment._
 
 **getTime():** _Returns the timestamp for the health record._
 
