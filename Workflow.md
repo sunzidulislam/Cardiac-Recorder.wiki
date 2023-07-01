@@ -2,7 +2,7 @@
 
 ![splash](https://github.com/sunzidulislam/Cardiac-Recorder/blob/ad2a023ff68a127c32b0cd85210d8dce5f6a11f7/splashscreen.png)
 
-The app starts with a splash screen that displays a logo for a few seconds.
+The app starts with a splash screen that displays the logo for a few seconds.
 
 
 
