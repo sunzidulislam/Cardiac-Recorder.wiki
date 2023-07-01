@@ -1,29 +1,4 @@
-## Sunzidul Islam(1907079)
-
-* UI Mock Design
-
-* UI Design and Visual Implementation
-
-* Firebase Authentication and User Account Management
-
-* UI Testing
-
-* Creating an Informative GitHub Readme
-
-* Generating and Hosting Javadoc Documentation
 
 
 
-## Israt Tasnim Esha(1907090)
-
-* UI Structure and App Logic Development
-
-* Firebase Integration and Data Management
-
-* Unit Testing
-
-* UML Designing
-
-* Developing a Comprehensive GitHub Wiki
-
-* Java Class Documentation
+* ![PROJECT](https://github.com/sunzidulislam/Cardiac-Recorder/assets/60359567/85135f67-1411-41ea-8b65-dadc39fe90ef)
