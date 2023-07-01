@@ -6,6 +6,6 @@ https://sunzidulislam.github.io/Cardiac-Recorder/com/example/gitproject/UserClas
 ## RecordList Documentation
 https://sunzidulislam.github.io/Cardiac-Recorder/com/example/gitproject/RecordList.html
 
-[**Next Page: Documentation And User Guide Using README File**](https://github.com/sunzidulislam/Cardiac-Recorder/wiki/Documentation-And-User-Guide-Using-README-File)
+[**Next Page:** _Documentation And User Guide Using README File_](https://github.com/sunzidulislam/Cardiac-Recorder/wiki/Documentation-And-User-Guide-Using-README-File)
 
-[**Previous Page: Mockup-Design**](https://github.com/sunzidulislam/Cardiac-Recorder/wiki/Mockup-Design)
+[**Previous Page:** _Mockup-Design_](https://github.com/sunzidulislam/Cardiac-Recorder/wiki/Mockup-Design)
