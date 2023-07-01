@@ -10,3 +10,6 @@ Mockup Design](https://www.figma.com/file/SfqienzO4c7fwIiry6UyXr/Untitled?type=d
 ![cardiac](https://github.com/sunzidulislam/Cardiac-Recorder/assets/60359567/c8649ea9-f014-4880-af92-4552df91dd46)
 
 
+[**Next Page: _Documentation Using Javadoc_**](https://github.com/sunzidulislam/Cardiac-Recorder/wiki/Mockup-Design)
+
+[**Previous Page: _Home_**](https://github.com/sunzidulislam/Cardiac-Recorder/wiki)
