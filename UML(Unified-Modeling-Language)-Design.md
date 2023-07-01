@@ -1,6 +1,6 @@
 Here is the UML Design in .drawio file for our _**Cardio**_
 
-[uml.drawio](https://github.com/sunzidulislam/Cardiac-Recorder/blob/main/uml.drawio)
+https://github.com/sunzidulislam/Cardiac-Recorder/blob/main/uml.drawio
 
 And here is the Screenshot
 
@@ -80,5 +80,4 @@ And here is the Screenshot
 
 
 
-### Mockup Design:
-https://github.com/sunzidulislam/Cardiac-Recorder/wiki/Mockup-Design
+[**Next Page: _Mockup Design_**](https://github.com/sunzidulislam/Cardiac-Recorder/wiki/Mockup-Design)
