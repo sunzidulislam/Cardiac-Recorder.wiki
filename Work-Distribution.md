@@ -1,2 +1,1 @@
-
-* ![PROJECT](https://github.com/sunzidulislam/Cardiac-Recorder/assets/60359567/85135f67-1411-41ea-8b65-dadc39fe90ef)
+![proj](https://github.com/sunzidulislam/Cardiac-Recorder/assets/60359567/0407fa61-b7bc-4c8f-98c4-246003584d3c)
