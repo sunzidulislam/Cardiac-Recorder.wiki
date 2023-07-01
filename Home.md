@@ -6,4 +6,4 @@ We know it's important to keep track of your health, so we made _**Cardio**_. It
 
 Our goal is to help you improve your health. _**Cardio**_ is here to support you on your journey to a healthier heart. Join us on our journey to revolutionize how people monitor their heart health. Let _**Cardio**_ be your trusted companion for a healthier and happier life.
 
-**Next Page:** [**Work Distribution**](https://github.com/sunzidulislam/Cardiac-Recorder/wiki/Work-Distribution)
+**Next Page:** [**_Work Distribution_**](https://github.com/sunzidulislam/Cardiac-Recorder/wiki/Work-Distribution)
