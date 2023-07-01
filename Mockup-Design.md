@@ -10,7 +10,7 @@ https://www.figma.com/file/SfqienzO4c7fwIiry6UyXr/Untitled?type=design&node-id=0
 
 This link provides a visual representation of the connections between the various elements in the design.
 
-The Comprehensive Design of the _Cardio_ Cardiac Recorder Android App
+The **Comprehensive Design** of the **_Cardio_** Cardiac Recorder Android App
 
 ![cardiac](https://github.com/sunzidulislam/Cardiac-Recorder/assets/60359567/c8649ea9-f014-4880-af92-4552df91dd46)
 
