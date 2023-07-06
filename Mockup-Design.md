@@ -14,6 +14,9 @@ The **Comprehensive Design** of the **_Cardio_** Cardiac Recorder Android App
 
 ![cardio recorder](https://github.com/sunzidulislam/Cardiac-Recorder/assets/60359567/586672b3-cb61-4de3-ae82-e477c6207eaa)
 
+![Screenshot 2023-07-06 135422](https://github.com/sunzidulislam/Cardiac-Recorder/assets/60359567/898b122f-223d-4891-8e55-026fe8593edf)
+
+
 
 
 **Next Page:** [**_Documentation Using Javadoc_**](https://github.com/sunzidulislam/Cardiac-Recorder/wiki/Documentation-Using-Javadoc)
