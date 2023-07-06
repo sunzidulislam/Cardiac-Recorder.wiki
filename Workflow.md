@@ -14,7 +14,7 @@ Likewise, clicking on the **Register Button** will lead to the **Register Page**
 ## Register Page
 ![HJ](https://github.com/sunzidulislam/Cardiac-Recorder/assets/60359567/192748aa-1e78-4fa5-a42a-29db3b952e76)
 
-## After registering, we will be directed to the **VerifyNumberPage** through OTP.
+### During the registration process, we will verify our account by using OTP verification.
 ![iPhone 12 Pro](https://github.com/sunzidulislam/Cardiac-Recorder/assets/60359567/69f682ae-71d3-4824-92d9-443841f5644c)
 
 ## Login Page
