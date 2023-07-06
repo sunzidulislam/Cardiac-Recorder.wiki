@@ -11,3 +11,4 @@ Our goal is to help you improve your health. _**Cardio**_ is here to support you
  - **_Israt Tasnim Esha(1907090)_**
 
 **Next Page:** [**_Work Distribution_**](https://github.com/sunzidulislam/Cardiac-Recorder/wiki/Work-Distribution)
+**App Video:** [Cardio](https://github.com/sunzidulislam/Cardiac-Recorder/assets/60359567/16e7f7e0-24be-49c6-8bb0-99e0aa78dbf3)
