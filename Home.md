@@ -7,6 +7,7 @@ We know it's important to keep track of your health, so we made _**Cardio**_. It
 Our goal is to help you improve your health. _**Cardio**_ is here to support you on your journey to a healthier heart. Join us on our journey to revolutionize how people monitor their heart health. Let _**Cardio**_ be your trusted companion for a healthier and happier life.
  
 **App Video:** 
+
 ![video6138575054255950671_AdobeExpress](https://github.com/sunzidulislam/Cardiac-Recorder/assets/60359567/c0cefdcb-524e-4759-9f33-804f2ea013d9)
 
 
