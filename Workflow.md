@@ -11,15 +11,14 @@ https://www.figma.com/file/SfqienzO4c7fwIiry6UyXr/Untitled?type=design&node-id=0
 Clicking on the **Login Button** will display the **Login Page**, where users can enter their credentials to access the application.
 Likewise, clicking on the **Register Button** will lead to the **Register Page**, where users can provide the required information to create a new account.
 
-## Login Page
-![UPD](https://github.com/sunzidulislam/Cardiac-Recorder/assets/60359567/df1e94a8-5d84-49eb-bae0-d35d717caa10)
-
 ## Register Page
 ![HJ](https://github.com/sunzidulislam/Cardiac-Recorder/assets/60359567/192748aa-1e78-4fa5-a42a-29db3b952e76)
 
 ## After registering, we will be directed to the **VerifyNumberPage** through OTP.
 ![iPhone 12 Pro](https://github.com/sunzidulislam/Cardiac-Recorder/assets/60359567/69f682ae-71d3-4824-92d9-443841f5644c)
 
+## Login Page
+![UPD](https://github.com/sunzidulislam/Cardiac-Recorder/assets/60359567/df1e94a8-5d84-49eb-bae0-d35d717caa10)
 
 After compeleting verify, we will be directed to the **Home Page**.
 
