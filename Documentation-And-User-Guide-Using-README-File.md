@@ -2,4 +2,6 @@ The Documentation and User Guide for _**Cardio**_ is provided through a README f
 
 https://github.com/sunzidulislam/Cardiac-Recorder/blob/f27c5dd45ee45191bfb6aa69a367b1d16fca0401/README.md
 
+## Thank You
+
 **Previous Page:** [**_Workflow_**](https://github.com/sunzidulislam/Cardiac-Recorder/wiki/Workflow)
