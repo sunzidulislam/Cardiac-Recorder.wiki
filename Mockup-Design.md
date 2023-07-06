@@ -2,11 +2,11 @@ Here is the mockup design for our _**Cardio**_ using Figma
 
 Initially, we have created a **Presentation Video/GIF** using Figma
 
-[Video ](https://www.figma.com/proto/SfqienzO4c7fwIiry6UyXr/Untitled?page-id=0%3A1&type=design&node-id=4-46&viewport=451%2C568%2C0.38&t=B3y6OMA42PCrbunx-1&scaling=scale-down&starting-point-node-id=1%3A2&mode=design)
+https://www.figma.com/proto/SfqienzO4c7fwIiry6UyXr/Untitled?page-id=0%3A1&type=design&node-id=4-46&viewport=451%2C568%2C0.38&t=B3y6OMA42PCrbunx-1&scaling=scale-down&starting-point-node-id=1%3A2&mode=design
 
 Here is the **Design Link** that shows how all the components are connected to each other:
 
-[Mockup Design](https://www.figma.com/file/SfqienzO4c7fwIiry6UyXr/Untitled?type=design&node-id=0%3A1&mode=design&t=4fj84y4pa3bl3UyZ-1)
+https://www.figma.com/file/SfqienzO4c7fwIiry6UyXr/Untitled?type=design&node-id=0%3A1&mode=design&t=4fj84y4pa3bl3UyZ-1
 
 This link provides a visual representation of the connections between the various elements in the design.
 
