@@ -2,6 +2,9 @@ Using Figma Workflow Prototype
 
 https://www.figma.com/file/SfqienzO4c7fwIiry6UyXr/Untitled?type=design&node-id=0%3A1&mode=design&t=atbpEMHkA8lny1jM-1
 
+![Screenshot 2023-07-06 135422](https://github.com/sunzidulislam/Cardiac-Recorder/assets/60359567/9317abad-4886-47ba-a6d1-421eb5db7578)
+
+
 ## Start Page
 ![H](https://github.com/sunzidulislam/Cardiac-Recorder/assets/60359567/4a4f96f4-23f4-4ec7-ad8c-b14fb3554169)
 
